@@ -1,12 +1,6 @@
-------------------------------------------------------------------------
-This is the project README file. Here, you should describe your project.
-Tell the reader (someone who does not know anything about this project)
-all he/she needs to know. The comments should usually include at least:
-------------------------------------------------------------------------
+PROJECT TITLE: EDUCATIONAL SNAKE GAME
+PURPOSE OF PROJECT: The purpose of this project is to test how fast your mind is at math and how good you are at the snake game.
+VERSION or DATE: 8/25/25
+AUTHORS: Ethan Tseng, Aarav Sawant
 
-PROJECT TITLE:
-PURPOSE OF PROJECT:
-VERSION or DATE:
-HOW TO START THIS PROJECT:
-AUTHORS:
-USER INSTRUCTIONS:
+
