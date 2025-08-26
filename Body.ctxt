@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Body
+comment1.params=
+comment1.target=void\ act()
+comment2.params=plength\ rotation\ next
+comment2.target=Body(int,\ int,\ Body)
+comment3.params=
+comment3.target=void\ increase()
+comment4.params=
+comment4.target=void\ decrease()
+numComments=5

@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=Head
+comment1.params=
+comment1.target=void\ act()
+comment2.params=
+comment2.target=void\ foundFood()
+comment3.params=
+comment3.target=void\ shrink()
+comment4.params=
+comment4.target=boolean\ isAIEdge()
+comment5.params=
+comment5.target=void\ death()
+comment6.params=
+comment6.target=int\ getScale()
+comment7.params=
+comment7.target=boolean\ getAlive()
+comment8.params=
+comment8.target=Head()
+comment9.params=aiControlled
+comment9.target=Head(boolean)
+numComments=10
